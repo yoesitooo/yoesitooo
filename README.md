@@ -13,8 +13,11 @@
 
 ## 🚀 Featured projects
 
+> 🏆 **1st place — City of Bogotá Innovation Hackathon** (*Hackathon de Innovación · Retos de Gestión Pública 2026*, Dec 2026) with **GLOBO 2.0**, a challenge set by Bogotá's Office for International Relations. I gathered requirements with the city's advisors and built the backend, the APIs and the LLM-agent flow.
+
 | Project | What it is | Proof | Stack |
 |---|---|---|---|
+| **[GLOBO 2.0](https://github.com/DrkGodEater9/Hackathon-De-Innovacion-Globo-2.0)**<br>🏆 1st place | Prototype of the system Bogotá uses to track its international cooperation: public portal, interactive map, open data with a read-only API, role-based approval flow and an AI assistant | Team of 3 (Horum Labs). My part: requirements with the city's advisors, backend and APIs (Apps Script + Sheets, signed-token sessions, role permissions) and the assistant's agent flow: guard, router, 6 specialist agents in parallel on free LLM tiers, and a harness that discards answers not backed by data | React · TypeScript · Vite · Google Apps Script · LLM agents (Groq, Gemini) · Vitest |
 | **[LexAI](https://github.com/yoesitooo/LexAI-AWS)**<br>[▶ live demo](https://lexai-horumlabs.vercel.app) | Legal-tech SaaS: a daily worker monitors Colombia's court system, diffs new court actions, analyses them with an LLM and computes legal deadlines in business days | Hackathon project built with a teammate · **846 passing tests** (incl. property-based), Docker Compose deploy with Caddy HTTPS | Next.js 16 · TypeScript · Prisma · PostgreSQL · node-cron · Docker |
 | **[Relevo](https://github.com/yoesitooo/Relevo)** | Webhook relay: verifies Standard Webhooks and GitHub signatures, deduplicates, and delivers with retries; Angular panel to inspect and redeliver | PostgreSQL as the queue (`FOR UPDATE SKIP LOCKED`) with a test of 4 concurrent workers and zero duplicate deliveries; 38 tests on real PostgreSQL, Playwright e2e, Postman run in CI, Docker Compose | Node.js · TypeScript · Fastify · PostgreSQL · Angular 22 · Docker |
 | **[Horum](https://github.com/yoesitooo/Saas)**<br/>[live demo](https://horum-booking.vercel.app) | Multi-tenant white-label booking SaaS with an embeddable widget | FastAPI REST API, slot-availability algorithm, Supabase RLS | Next.js 14 · FastAPI · Supabase |
